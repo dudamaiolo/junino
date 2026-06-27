@@ -1,0 +1,281 @@
+/* Variáveis do Tema Baseado nas Suas Preferências */
+:root {
+    --cor-principal: #1a237e;     /* Azul Noite */
+    --cor-secundaria: #ffca28;    /* Amarelo Milho */
+    --cor-destaque: #e65100;      /* Laranja Fogueira */
+    --cor-fundo: #fff8e1;         /* Creme Suave */
+    --cor-texto: #4e342e;         /* Marrom Escuro */
+    --cor-card: #ffffff;
+    --fonte-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-principal);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- BANDEIRINHAS ANIMADAS --- */
+.varal-bandeirinhas {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--cor-principal);
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.bandeirinha {
+    width: 35px;
+    height: 45px;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 50% 75%, 0% 100%);
+    animation: balanco 2s ease-in-out infinite alternate;
+    transform-origin: top center;
+}
+
+.cor1 { background-color: #ff3d00; animation-delay: 0s; }
+.cor2 { background-color: #ffea00; animation-delay: 0.2s; }
+.cor3 { background-color: #00e676; animation-delay: 0.4s; }
+.cor4 { background-color: #00b0ff; animation-delay: 0.6s; }
+
+@keyframes balanco {
+    0% { transform: rotate(-10deg); }
+    100% { transform: rotate(10deg); }
+}
+
+/* --- HEADER / MENU --- */
+.header {
+    background-color: var(--cor-destaque);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* --- BANNER PRINCIPAL --- */
+.banner {
+    background: linear-gradient(180deg, var(--cor-principal) 0%, #0d123e 100%);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    position: relative;
+}
+
+.subtitulo {
+    color: var(--cor-secundaria);
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* --- FOGUEIRA EM CSS --- */
+.fogueira {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    margin: 30px auto;
+}
+
+.fogo {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    width: 30px;
+    height: 30px;
+    background: var(--cor-destaque);
+    border-radius: 50% 0 50% 50%;
+    transform: rotate(-45deg);
+    animation: queimar 0.5s infinite alternate;
+    box-shadow: 0 0 15px var(--cor-secundaria);
+}
+
+.lenha {
+    position: absolute;
+    bottom: 0;
+    width: 60px;
+    height: 12px;
+    background: #5d4037;
+    border-radius: 5px;
+}
+
+@keyframes queimar {
+    0% { transform: rotate(-45deg) scale(1); background: var(--cor-destaque); }
+    100% { transform: rotate(-45deg) scale(1.15); background: var(--cor-secundaria); }
+}
+
+/* CONTADOR */
+.countdown-container {
+    margin-top: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#contador {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+    letter-spacing: 1px;
+}
+
+/* --- LAYOUT GLOBAL & SEÇÕES --- */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.secao {
+    background: var(--cor-card);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    border-bottom: 4px solid var(--cor-secundaria);
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #6d4c41;
+}
+
+/* GRADES (FLEXBOX / GRID) */
+.grade-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.item-info {
+    background: var(--cor-fundo);
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: var(--cor-fundo);
+    padding: 20px 10px;
+    border-radius: 10px;
+    border: 1px dashed var(--cor-destaque);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.lista-atracoes {
+    list-style: none;
+    display: inline-block;
+    text-align: left;
+}
+
+.lista-atracoes li {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* BOTOES E FORMULARIOS */
+.btn-mapa, .btn-enviar {
+    display: inline-block;
+    background: var(--cor-destaque);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.btn-mapa:hover, .btn-enviar:hover {
+    background: #bf360c;
+}
+
+.form-rsvp {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto 0;
+    gap: 15px;
+}
+
+.form-rsvp input {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* RODAPÉ */
+.footer {
+    background: var(--cor-texto);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* CONFETES FX */
+#container-confetes {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    pointer-events: none;
+    z-index: 999;
+    overflow: hidden;
+}
+
+.confete {
+    position: absolute;
+    width: 10px; height: 10px;
+    animation: cair 3s linear forwards;
+}
+
+@keyframes cair {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+}
+
+/* Responsividade Básica para Celulares Menores */
+@media(max-width: 600px) {
+    .nav { display: flex; flex-direction: column; gap: 5px; }
+    .grade-info { flex-direction: column; }
+}

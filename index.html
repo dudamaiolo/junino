@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grande Arraiá - Convite Especial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="varal-bandeirinhas">
+        <div class="bandeirinha cor1"></div>
+        <div class="bandeirinha cor2"></div>
+        <div class="bandeirinha cor3"></div>
+        <div class="bandeirinha cor4"></div>
+        <div class="bandeirinha cor1"></div>
+        <div class="bandeirinha cor2"></div>
+        <div class="bandeirinha cor3"></div>
+        <div class="bandeirinha cor4"></div>
+    </div>
+
+    <header class="header">
+        <h1 class="logo">🔥 Arraiá do Rancho 🔥</h1>
+        <nav class="nav">
+            <a href="#sobre">Início</a>
+            <a href="#detalhes">Informações</a>
+            <a href="#comidas">Comidas</a>
+            <a href="#atracoes">Atrações</a>
+            <a href="#rsvp">Confirmar</a>
+        </nav>
+    </header>
+
+    <section class="banner" id="sobre">
+        <div class="banner-conteudo">
+            <h2>Olha a Chuuuva! É Mentira! 🎉</h2>
+            <p class="subtitulo">Você foi convidado para o melhor Arraiá do ano!</p>
+            
+            <div class="fogueira">
+                <div class="fogo"></div>
+                <div class="lenha"></div>
+            </div>
+
+            <div class="countdown-container">
+                <h3>Faltam quantos dias pro doce?</h3>
+                <div id="contador">Carregando contagem...</div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <section class="secao sobre-festa">
+            <h2>✨ Bem-vindo ao Nosso Arraiá ✨</h2>
+            <blockquote>
+                "Prepare sua camisa xadrez, coloque o chapéu de palha e venha fazer parte do nosso Arraiá! Esperamos você para uma noite cheia de alegria, comidas típicas, música e muita diversão!"
+            </blockquote>
+        </section>
+
+        <section class="secao card-info" id="detalhes">
+            <h2>📅 Informações do Evento</h2>
+            <div class="grade-info">
+                <div class="item-info">
+                    <h3>📅 Data</h3>
+                    <p>25 de Junho</p>
+                </div>
+                <div class="item-info">
+                    <h3>⏰ Horário</h3>
+                    <p>19:00h</p>
+                </div>
+                <div class="item-info">
+                    <h3>🤠 Traje Sugerido</h3>
+                    <p>Caráter / Xadrez bem bonito!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="comidas">
+            <h2>🌽 Nosso Cardápio Junino</h2>
+            <p class="centralizado">Dá uma olhada nas delícias que te esperam:</p>
+            <div class="grade-cards">
+                <div class="card">🍿 <h3>Pipoca</h3></div>
+                <div class="card">🌽 <h3>Milho Verde</h3></div>
+                <div class="card">🍯 <h3>Canjica / Pamonha</h3></div>
+                <div class="card">🔥 <h3>Quentão</h3></div>
+                <div class="card">🥜 <h3>Pé de Moleque</h3></div>
+                <div class="card">🍎 <h3>Maçã do Amor</h3></div>
+            </div>
+        </section>
+
+        <section class="secao" id="atracoes">
+            <h2>🪗 Brincadeiras & Atrações</h2>
+            <ul class="lista-atracoes">
+                <li>💃 Grande Quadrilha Improvisada</li>
+                <li>🎣 Pescaria Premiada</li>
+                <li>💌 Correio Elegante</li>
+                <li>🎶 Muita Música Junina de Qualidade</li>
+            </ul>
+        </section>
+
+        <section class="secao local">
+            <h2>📍 Onde vai ser o Pipoco?</h2>
+            <p><strong>Rancho Luz da Lua</strong></p>
+            <p>Prepare o GPS e clique no botão abaixo para ver o mapa do local:</p>
+            <a href="https://maps.app.goo.gl/FQLXUcJiYc2zaJg27" target="_blank" class="btn-mapa">🗺️ Abrir Mapa no Google Maps</a>
+        </section>
+
+        <section class="secao rsvp" id="rsvp">
+            <h2>💌 Confirmar Presença</h2>
+            <p>Ajude o anfitrião a calcular o tamanho da panela de canjica!</p>
+            <form id="form-rsvp" class="form-rsvp">
+                <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+                <input type="number" id="acompanhantes" placeholder="Quantidade de Acompanhantes" min="0" required>
+                <button type="submit" class="btn-enviar">Confirmar Presença! ✨</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Feito com ❤️ e muita paçoca | 2026</p>
+    </footer>
+
+    <div id="container-confetes"></div>
+
+    <script href="main.js" src="main.js"></script>
+</body>
+</html>
